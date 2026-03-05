@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+</head>
+<body>
+    <main class="container">
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <section id="painel">
+
+        </section>
+    </main>
+    <button onclick="gerarOi()">Gerar oi's</button>
+    
+</body>
+<script>
+    function gerarOi() {
+        listaDiv = document.querySelectorAll("div");
+        painel = document.getElementById("painel");
+        
+        
+        listaDiv.forEach(div => {
+            div.innerHTML = "<h1>Oi</h1>";
+        })
+    }
+</script>
+<style>
+    .container {
+        display: flex;
+        gap: 10px;
+        width: 100%;
+    }
+
+    div {
+        width: 75px;
+        height: 75px;
+        background-color: red;
+    }
+</style>
+</html>
